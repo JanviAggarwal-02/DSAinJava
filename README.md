@@ -43,6 +43,7 @@ Data Structures and Algorithms practice and implementations in Java.
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/JanviAggarwal-02/DSAinJava/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/JanviAggarwal-02/DSAinJava/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/JanviAggarwal-02/DSAinJava/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/JanviAggarwal-02/DSAinJava/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/JanviAggarwal-02/DSAinJava/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/JanviAggarwal-02/DSAinJava/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/JanviAggarwal-02/DSAinJava/tree/master/0053-maximum-subarray) |
@@ -189,6 +190,7 @@ Data Structures and Algorithms practice and implementations in Java.
 | [0017-letter-combinations-of-a-phone-number](https://github.com/JanviAggarwal-02/DSAinJava/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0039-combination-sum](https://github.com/JanviAggarwal-02/DSAinJava/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/JanviAggarwal-02/DSAinJava/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/JanviAggarwal-02/DSAinJava/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/JanviAggarwal-02/DSAinJava/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/JanviAggarwal-02/DSAinJava/tree/master/0078-subsets) |
 | [0401-binary-watch](https://github.com/JanviAggarwal-02/DSAinJava/tree/master/0401-binary-watch) |
